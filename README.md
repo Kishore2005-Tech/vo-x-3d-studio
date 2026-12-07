@@ -20,7 +20,7 @@
 
 ## 🎯 Project Overview
 
-**Vox3D Studio** is a high-end, fully animated 3D website delivered as a **freelance project for a client seeking a premium digital presence**. This isn't a template — it's a handcrafted, motion-first web experience where **every single page transition is a cinematic animation**, and every element is orchestrated with precision timing and spatial depth.
+**Vox3D Studio is a high-end, fully animated 3D website delivered as a **freelance project for a client seeking a premium digital presence**. This isn't a template — it's a handcrafted, motion-first web experience where **every single page transition is a cinematic animation**, and every element is orchestrated with precision timing and spatial depth.
 
 This project represents the full spectrum of modern frontend engineering — blending **3D rendering, physics-based motion, scroll-driven storytelling, and seamless UX** into one cohesive experience.
 
